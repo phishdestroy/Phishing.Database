@@ -378586,6 +378586,8 @@ sportisimo.flyingtiger-dk.shop
 sportisimo.hoferrat.sbs
 sportisimohuu.shop
 sportisimo.iiifinestore-rocccc.sbs
+sportisimo.jyssk.sbs
+sportisimo.jyssk.shop
 sportisimo.manorswiss.sbs
 sportisimo.mrwonderful-esvasfafs.sbs
 sportisimoonlineshop.com
@@ -378599,6 +378601,8 @@ sportisimos-cz.shop
 sportisimo.sfd-pl.shop
 sportisimoshop.com
 sportisimoskonline.shop
+sportisimo-store.shop
+sportisimostore.shop
 sportisimotop-cz.shop
 sportmovementcentre.com
 sport-on.midasbuy-page.com
