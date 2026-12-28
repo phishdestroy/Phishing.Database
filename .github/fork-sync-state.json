@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-27T11:47:13.713797+00:00",
+  "checked_at": "2026-12-28T14:14:54.080293+00:00",
   "upstream": "Phishing-Database/Phishing.Database",
   "upstream_branch": "master",
-  "upstream_commit": "164a3ac7735b5fa568b85b61cceefedfe131a2f3",
+  "upstream_commit": "a8f9fc1a7aa27513449e18f7d34419fe96054d72",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
